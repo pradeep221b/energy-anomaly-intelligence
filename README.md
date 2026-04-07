@@ -308,12 +308,6 @@ Manual steps:
 - It includes uncertainty, backtesting, and portfolio comparison
 - It ships with tests and CI
 
-## Resume-Ready Outcomes
-
-- Built an energy anomaly detection system on 2M+ smart-meter readings using Isolation Forest with two-layer validation and business severity scoring
-- Developed an XGBoost regional demand forecaster with walk-forward backtesting, Tree SHAP explainability, and conformal-style interval bands
-- Simulated a multi-household portfolio from a real baseline to surface comparative anomaly insights in a Streamlit dashboard
-- Delivered production-style analytics artifacts through DuckDB, Parquet, automated tests, and CI-ready repo structure
 
 ## Validation
 
