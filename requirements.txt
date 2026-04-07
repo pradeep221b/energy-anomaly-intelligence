@@ -1,0 +1,17 @@
+duckdb>=1.2.2
+holidays>=0.72
+joblib>=1.4.2
+jupyterlab>=4.4.0
+kaleido>=1.2.0
+meteostat>=1.6.8
+numpy>=2.2.4
+pandas>=2.2.3
+plotly>=6.0.1
+pyarrow>=19.0.1
+pytest>=8.3.5
+python-dotenv>=1.0.1
+requests>=2.32.3
+scikit-learn>=1.6.1
+scipy>=1.15.2
+streamlit>=1.44.1
+xgboost>=3.0.0
