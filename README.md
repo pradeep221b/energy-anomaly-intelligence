@@ -291,23 +291,6 @@ Manual steps:
 | Retraining cadence | Monthly recommended | Monthly recommended |
 | Known limitation | Single-household real baseline | Extreme shock performance depends on available exogenous signals |
 
-## Limitations & Honest Next Steps
-
-- The real anomaly baseline comes from one household, not a full utility portfolio
-- The simulated portfolio is included to demonstrate portfolio analytics patterns, not to pretend there were three independent real homes
-- The household anomaly taxonomy is still built from a residential European meter and would need per-home calibration in production
-- The demand forecast does not yet include SCADA feeds, outage data, or transmission constraints
-- Prediction intervals are residual-based and useful for operations, but they are not a full probabilistic forecasting model
-
-## Why This Is Stronger Than A Notebook Demo
-
-- It separates anomaly detection and forecasting into the right model classes
-- It validates anomalies with a second statistical layer instead of trusting the unsupervised model alone
-- It treats time-series evaluation correctly with leakage-safe validation
-- It explains model behavior instead of showing only accuracy
-- It includes uncertainty, backtesting, and portfolio comparison
-- It ships with tests and CI
-
 
 ## Validation
 
